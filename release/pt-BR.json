@@ -4189,22 +4189,22 @@
                 "Nosso... Alvo... Deve estar por aqui... Sem perda de tempo agora. Vamos lá.",
                 "Eu consegui... Eu... Consegui..? Hmmh... Deve estar por aqui em algum lugar... Vamos terminar isso tudo."
             ],
-            "cargo1": [
+            "cargo1": [eu...eu acho que...è...isso?
                 "I... I think this... Is... it..?"
             ],
-            "cargo2": [
+            "cargo2": [isso não è uma bate...ri... o-oque... ta fazendo...?
                 "That... Is not a batt....wh... W-what's it... Doing..?"
             ],
-            "cargoimpale": [
+            "cargoimpale": [AAARRGGHH QUE INFERNO!!? POR QUE??
                 "AAAGHH! WHAT THE HELL!? WHY?"
             ],
-            "cargoimpale2": [
+            "cargoimpale2": [h-hmmm...bem... eu... eu me sinto... empoderado por isso...? me sinto... c-claro
                 "H-hmm... Well... I... I do feel... Empowered by this..? I feel... L-lighter."
             ],
-            "cargoimpale3": [
+            "cargoimpale3": [eu... eu consegui mesmo....bem... eu vou... não vamos ficar muito confiante... acho que posso usar aquela capsula para retornar, vamos para a superficie.
                 "I... I r-really did it... Well... I'll... Let's not get too confident... I think I can use that pod to return. Let's get to the surface."
             ],
-            "wwmrwrongway": [
+            "wwmrwrongway": [eu não acho que esse seja o caminho certo... i deveria ir direto para a fonte daqueles pulsos estranhos...
                 "I don't think this is the right way... I should go towards the source of those weird pulses..."
             ],
             "endlessloop0": [
@@ -4213,7 +4213,7 @@
             "endlessloop1": [
                 "...Isso não tá fluindo do jeito que eu esperava... Não tenho ideia o que eu poderia fazer... Bem. Ugh. A terceira vez é a que dá sorte, não é..?"
             ],
-            "endlessloop2": [
+            "endlessloop2": [UUUUGGGHHH!!! OQUE EU DEVERIA TA FAZENDO!? dane-se isso... vai pro inferno com esse coração...grrrhh...eu preciso ir pra baixo para sobreviver de qualquer jeito. mas que cacete.
                 "UUUGGGHHHHH!! WHAT AM I SUPPOSED TO BE DOING!? Damn this... To hell with that heart... Grrrhh...I need to go down to survive anyway. What a shitshow."
             ],
             "endlessloop3": [
@@ -4222,54 +4222,74 @@
             "endlessloopdefault": [
                 "Vamos dando voltas, voltas e mais voltas..."
             ],
-            "endpodexamine": [
+            "endpodexamine": [C-cargo... primeiro...
                 "C-cargo... First..."
             ],
-            "ascententer": [
+            "ascententer": [parece que a distancia disso vai atè là.... o unico caminhho è pra cima. vamos nessa
                 "Looks like thats as far as it'll go... The only way's up. Let's go."
             ],
-            "labenter": [
+            "labenter": [(eu vou cooperar por agora... ir contra eles me mataria. talves eu ache uma oportunidade
                 "(I'll comply for now... Trying to go against them would get me killed. Maybe I'll find an opportunity...)"
             ],
-            "labresponse": [
+            "labresponse": [nem ferrando que falo com eles, não depois....disso
                 "(...Like hell I'm talking to them. Not after...that.)"
             ],
-            "labthink1": [
+            "labthink1": [essa è a hora....se... se eu tivesse uma arma, ou algo...
                 "(This is the moment... If... If I had a gun, or something...)"
             ],
-            "labthink2": [
+            "labthink2": [eu poderia...matar ele. atirar aquela coisa no telhado... ir atraves daquele ralo. escapar..?
                 "(I could... Kill him. Shoot that thing on the ceiling... Go through that grate. Escape..?)"
             ],
-            "labthink2chip": [
+            "labthink2chip": [i poderia... não. eu não posso. eles me matariam com o chip. droga
                 "(I could... No. I can't. They'd kill me with the chip. Damn it.)"
             ],
-            "labshoot": [
+            "labshoot": [NNGGRRAAAAAHHHH!!!! VAI SE FUDER!!! EU NÃO VOU AGUENTAR MAIS DAS SUAS MERDAS
                 "NNGGRRAAAAHHHH!! FUCK YOU!!! I'M NOT TAKING ANY MORE OF YOUR SHIT!!!"
             ],
-            "labcommentcalm": [
+            "labcommentcalm": [nghh... grrh... eles vão pagar....
                 "Nghh... Grrh... They'll pay...",
+               eles... pagaram por isso
                 "They'll pay for this...",
+                sofrer.... as consequencias
                 "Sufffer...the consequences...",
+                ja deu. dessa. MERDA!
                 "So done. With. This. SHIT!",
+                vai pro inferno. vai pro inferno. todos voces
                 "Go to hell. Go to hell. All of you...",
+                è o fim.
                 "It's the end.",
+                fudidos. desgraçados. lixos. cuzoes
                 "Fuckers. Fuckers. Fuckers. Dipshits.",
+                ninguem vai ligar se eles desaparecerem
                 "No one will care when they go missing.",
+                (nada pode me parar)
                 "(Nothing can stop me.)",
+                tenham o que mereçam
                 "Win stupid fucking prizes..."
             ],
             "labcommentcombat": [
+                VÃO SE FUDER!! VÃO SE FUDER!! VÃO SE FUDER TODOS VOCES
                 "FUCK YOU!! FUCK YOU!!!! FUCK ALL OF YOU!!!!",
+                EU VOU VER SEUS OLHOS SE ESVAZIAR DA SUA VIDA!!!
                 "I'LL WATCH THE LIFE DRAIN OUT OF YOUR EYES!!!",
+                PRO INFERNO TODOS VOCES!!!
                 "TO HELL WITH YOU!!!",
+                CHEGA DESSA MERDA
                 "NO MORE OF THIS SHIT!!",
+                CANSEI DESSES JOGUINHOS
                 "I'M DONE WITH THESE GAMES!!",
                 "GRRRAAHHHHH!!",
+                QUEM CARALHOS VOCE ACHA QUE È?
                 "WHO DO YOU THINK YOU FUCKING ARE!?",
+                NINGUEM VAI SE LEMBRAR DE VOCE!!
                 "NO ONE WILL REMEMBER YOU!!",
+                VOCE VAI PAGAR POR TUDO QUE FEZ!!
                 "YOU'LL ALL PAY FOR WHAT YOU'VE DONE!!",
+                EU NÃO VOU CAIR!!
                 "I'M NOT GOING DOWN!!",
+                SEUS REVESTIDOS DO CARALHO!!
                 "YOU COATED FUCKS!!",
+                VAI PRO INFERNO!!
                 "GO TO HELL!!!!"
             ],
             "vomitresponse": [
